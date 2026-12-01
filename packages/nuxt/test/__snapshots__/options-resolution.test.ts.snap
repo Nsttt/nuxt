@@ -1400,6 +1400,29 @@ exports[`options resolution > resolves ssr disabled 1`] = `
 }
 `;
 
+exports[`options resolution > resolves ssr disabled with inline styles 1`] = `
+{
+  "changes": {
+    "experimental.payloadExtraction": false,
+    "features.inlineStyles": true,
+    "ssr": false,
+  },
+  "diagnostics": [],
+}
+`;
+
+exports[`options resolution > resolves ssr disabled with legacy inline styles 1`] = `
+{
+  "changes": {
+    "experimental.inlineSSRStyles": true,
+    "experimental.payloadExtraction": false,
+    "features.inlineStyles": true,
+    "ssr": false,
+  },
+  "diagnostics": [],
+}
+`;
+
 exports[`options resolution > resolves ssr streaming enabled 1`] = `
 {
   "changes": {

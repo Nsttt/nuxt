@@ -188,7 +188,6 @@ describe('ssr styles', () => {
         name: 'test:inspect-ssr-plugins',
         buildStart () {
           if (this.environment.name === 'ssr') {
-            console.log()
             ssrPluginNames = this.environment.plugins.map(p => p.name)
           }
         },

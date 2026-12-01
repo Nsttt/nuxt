@@ -81,6 +81,8 @@ const cases: Record<string, NuxtConfig> = {
   'dev': { dev: true },
   'test': { test: true },
   'ssr disabled': { ssr: false },
+  'ssr disabled with inline styles': { ssr: false, features: { inlineStyles: true } },
+  'ssr disabled with legacy inline styles': { ssr: false, experimental: { inlineSSRStyles: true } as never },
   'webpack builder': { builder: 'webpack' },
   'rspack builder': { builder: 'rspack' },
   'rsbuild builder': { builder: 'rsbuild' },
